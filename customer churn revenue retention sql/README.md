@@ -1,6 +1,6 @@
-# 📊 Customer Churn & Revenue Retention Intelligence
+#  Customer Churn & Revenue Retention Intelligence
 
-## 🎯 Executive Summary
+##  Executive Summary
 Analyzed **1M+ transactions** from a UK-based online retailer spanning 24 months (2009-2011) to build a complete customer retention analytics engine. Using RFM segmentation, cohort retention analysis, and revenue impact modeling, identified **£2.1M in annual revenue at risk** from churning customers and proposed a targeted winback strategy projected to recover **£315K annually**.
 
 ## 💡 Key Findings
@@ -10,7 +10,7 @@ Analyzed **1M+ transactions** from a UK-based online retailer spanning 24 months
 - **Seasonal Patterns:** Revenue peaks in November (holiday season) with a 3.4x multiplier over the annual average
 - **International Opportunity:** While UK dominates volume, German and French customers show 28% higher repeat purchase rates
 
-## 🛠️ SQL Techniques Demonstrated
+##  SQL Techniques Demonstrated
 - **Star Schema Design:** Normalized raw transaction log into dimensional model
 - **RFM Segmentation:** `NTILE()` window function for customer scoring across 11 segments
 - **Cohort Retention Matrix:** `DATE_FORMAT`, `TIMESTAMPDIFF`, `CTE`s for monthly retention tracking
@@ -18,7 +18,7 @@ Analyzed **1M+ transactions** from a UK-based online retailer spanning 24 months
 - **Customer Lifetime Value:** Aggregated LTV with segment-level breakdowns
 - **Data Cleaning Pipeline:** Handling returns, NULL customers, test records, duplicates
 
-## 📊 Customer Segments (RFM)
+##  Customer Segments (RFM)
 | Segment | Customers | % of Revenue | Recommended Action |
 |:--------|:---------:|:------------:|:-------------------|
 | Champions | 468 | 42% | VIP loyalty program |
@@ -27,7 +27,7 @@ Analyzed **1M+ transactions** from a UK-based online retailer spanning 24 months
 | Hibernating | 1,942 | 8% | Sunset or reactivation offer |
 | New/Promising | 1,442 | 8% | Onboarding nurture sequence |
 
-## 🗂️ Repository Structure
+##  Repository Structure
 ```text
 customer-churn-revenue-retention-sql/
 │
@@ -48,7 +48,7 @@ customer-churn-revenue-retention-sql/
     └── 06_business_recommendations.sql <- Queries backing business strategy
 ```
 
-## 📈 Methodology
+##  Methodology
 1. **Schema Normalization** — Transformed raw transaction log into star schema
 2. **Data Quality Audit** — Cleaned 1M+ records (removed test entries, handled returns, fixed nulls)
 3. **RFM Segmentation** — Scored customers on Recency, Frequency, Monetary value
@@ -56,20 +56,20 @@ customer-churn-revenue-retention-sql/
 5. **Revenue Impact** — Quantified churn cost, LTV, NRR, and recovery potential
 6. **Strategic Recommendations** — Translated data into 5 actionable business strategies
 
-## 🗄️ Database & Tools
+##  Database & Tools
 - **Database:** MySQL 8.0
 - **IDE:** MySQL Workbench / DBeaver
 - **Visualization:** Tableau Public
 - **Dataset:** [UCI - Online Retail II](https://archive.ics.uci.edu/dataset/502/online+retail+ii)
 
-## 🚀 How to Run
+##  How to Run
 1. Clone this repository
 2. Download the dataset (link above), export to CSV
 3. Place CSV files in `data/raw/`
 4. Run SQL scripts in numerical order: `00` → `01` → `02` → ... → `06`
 5. Each script includes verification queries to ensure accuracy at every step.
 
-## 🔮 Future Enhancements
+##  Future Enhancements
 - Predictive churn model using Python (logistic regression / random forest)
 - Automated monthly retention reporting via stored procedures
 - Integration with email marketing platform for automated winback triggers
